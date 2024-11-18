@@ -1,0 +1,4 @@
+PyMuPDF==1.22.5
+openai==0.28
+fpdf==1.7.2
+numpy==1.26.3
