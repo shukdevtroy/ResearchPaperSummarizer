@@ -106,7 +106,7 @@ if uploaded_file is not None:
         st.write(topic)
 
         # Button to download results as a PDF
-        if st.button("Download Summary as PDF"):
+        if st.button("Get the Summary PDF"):
             pdf_path = create_pdf(summary, topic, uploaded_file.name)
             st.download_button(
                 label="Download Summary PDF",
